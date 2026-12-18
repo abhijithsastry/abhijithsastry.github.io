@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1020">
-  <meta name="description" content="Abhijith Sastry is a GIS professional with 12+ years of experience in spatial data management, mineral rights mapping, well analysis and Python-based GIS automation.">
+  <meta name="description" content="Abhijith Sastry — GIS professional showcasing spatial analysis, Python programming, GIS automation and Web GIS development.">
   <meta name="author" content="Abhijith Sastry">
-  <title>Abhijith Sastry | GIS Professional & Geospatial Python</title>
+  <title>Abhijith Sastry | GIS · Programming · Web GIS</title>
   <style>
     :root {
       color-scheme: dark;
@@ -118,6 +118,16 @@
     .skill-card h3 { margin: 0 0 8px; font-size: 1rem; }
     .skill-card p { color: var(--muted); margin: 0; font-size: .9rem; }
     .skill-label { display: inline-block; color: var(--blue); font-size: .7rem; font-weight: 780; letter-spacing: .1em; text-transform: uppercase; margin-bottom: 12px; }
+    .pillars-grid { grid-template-columns: repeat(3,minmax(0,1fr)); align-items: stretch; }
+    .pillar-card { display: flex; flex-direction: column; min-height: 355px; padding: 25px; background: linear-gradient(155deg, rgba(20,36,58,.9), rgba(13,22,38,.92)); }
+    .pillar-card h3 { font-size: 1.25rem; letter-spacing: -.025em; margin-bottom: 10px; }
+    .pillar-card p { min-height: 78px; }
+    .skill-list { list-style: none; margin: 12px 0 22px; padding: 0; display: grid; gap: 9px; color: #d5e0ed; font-size: .85rem; }
+    .skill-list li { position: relative; padding-left: 18px; }
+    .skill-list li:before { content: "•"; position: absolute; left: 1px; color: var(--mint); font-weight: 900; }
+    .pillar-card .tags { margin-top: auto; }
+    .skills-note { color: var(--subtle); font-size: .83rem; margin: 17px 2px 0; }
+
     .experience { display: grid; grid-template-columns: 220px 1fr; gap: 30px; padding: 27px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16,26,43,.7); }
     .experience-years { color: var(--mint); font-size: 2rem; font-weight: 800; letter-spacing: -.06em; line-height: 1.1; }
     .experience-years small { display: block; margin-top: 7px; color: var(--muted); font-size: .78rem; font-weight: 550; letter-spacing: 0; }
@@ -151,7 +161,9 @@
       .stat { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
       .stat span { margin: 0; text-align: right; }
       .section { padding: 57px 0; }
-      .project-grid, .skills-grid { grid-template-columns: 1fr; }
+      .project-grid, .skills-grid, .pillars-grid { grid-template-columns: 1fr; }
+      .pillar-card { min-height: 0; }
+      .pillar-card p { min-height: 0; }
       .project { min-height: 0; }
       .experience { grid-template-columns: 1fr; gap: 17px; }
       .about-card, .contact-panel { padding: 23px; }
@@ -171,7 +183,7 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
+        <a href="#expertise">Expertise</a>
         <a href="#experience">Experience</a>
         <a class="nav-cta" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
       </div>
@@ -182,10 +194,10 @@
     <div class="container">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow">GIS Professional · Geospatial Python</div>
+          <div class="eyebrow">GIS · Programming · Web GIS</div>
           <h1>Making spatial data <span>work smarter.</span></h1>
-          <p class="hero-role">GIS Analyst | Spatial Data Management | Python Automation</p>
-          <p class="hero-copy">I bring 12+ years of GIS experience across geospatial data management, mineral rights mapping and well-related spatial analysis. I build practical workflows that make spatial data processing more consistent, efficient and easier to maintain.</p>
+          <p class="hero-role">GIS Analyst | Python Programmer | Web GIS Practitioner</p>
+          <p class="hero-copy">I bring 12+ years of GIS experience across geospatial data management, mineral rights mapping and well-related spatial analysis. I combine that domain knowledge with Python automation and a growing Web GIS skill set to build practical, data-focused solutions.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
             <a class="btn btn-secondary" href="https://www.linkedin.com/in/abhijith-sastry-8437109/" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
@@ -224,13 +236,13 @@
               </g>
             </svg>
           </div>
-          <div class="visual-label"><strong>Spatial thinking. Practical automation.</strong><span>GIS workflows · Data quality · Spatial analysis</span></div>
+          <div class="visual-label"><strong>GIS · Code · Web mapping.</strong><span>Spatial workflows · Automation · Web GIS</span></div>
         </div>
       </div>
       <div class="stats" aria-label="Professional highlights">
         <div class="stat"><strong>12+ years</strong><span>GIS & spatial data experience</span></div>
-        <div class="stat"><strong>GIS + Python</strong><span>Automation & data workflows</span></div>
-        <div class="stat"><strong>Open-source</strong><span>Building geospatial project work</span></div>
+        <div class="stat"><strong>Programming</strong><span>Python scripts & GIS automation</span></div>
+        <div class="stat"><strong>Web GIS</strong><span>Web mapping & interactive GIS technologies</span></div>
       </div>
     </div>
   </header>
@@ -304,18 +316,54 @@
       </div>
     </section>
 
-    <section class="section" id="skills">
+    <section class="section" id="expertise">
       <div class="container">
         <div class="section-head">
-          <div><div class="kicker">Capabilities</div><h2>Technical toolkit</h2></div>
-          <p class="section-intro">A practical mix of established GIS tools and technologies I am actively developing.</p>
+          <div><div class="kicker">What I bring</div><h2>Three connected skill areas</h2></div>
+          <p class="section-intro">My portfolio brings together hands-on GIS experience, practical programming and the tools used to build modern Web GIS solutions.</p>
         </div>
-        <div class="skills-grid">
-          <article class="skill-card"><span class="skill-label">Core GIS</span><h3>GIS & spatial analysis</h3><p>ArcGIS Pro, ArcPy, geoprocessing, vector and raster data, coordinate reference systems, mineral rights mapping and well-related spatial analysis.</p></article>
-          <article class="skill-card"><span class="skill-label">Python workflows</span><h3>Python & geospatial libraries</h3><p>Python scripting, GeoPandas, Shapely, file handling, CSV reporting, data validation and workflow automation.</p></article>
-          <article class="skill-card"><span class="skill-label">Developing</span><h3>Open-source spatial data</h3><p>PostGIS, Rasterio, GDAL, NumPy, H3-py and DuckDB through hands-on learning and project work.</p></article>
-          <article class="skill-card"><span class="skill-label">Working knowledge & learning</span><h3>Web GIS & data tools</h3><p>ArcGIS Online, ArcGIS JavaScript API, Mapbox, JavaScript, Excel automation and web mapping concepts.</p></article>
+        <div class="skills-grid pillars-grid">
+          <article class="skill-card pillar-card">
+            <span class="skill-label">01 · Domain expertise</span>
+            <h3>GIS & Spatial Analysis</h3>
+            <p>Turning spatial datasets into reliable information through geoprocessing, data management, mapping and quality control.</p>
+            <ul class="skill-list">
+              <li>ArcGIS Pro and ArcPy</li>
+              <li>Vector and raster data workflows</li>
+              <li>Mineral rights and well-related mapping</li>
+              <li>Coordinate systems and spatial data QA/QC</li>
+              <li>ArcGIS Online</li>
+            </ul>
+            <div class="tags"><span class="tag">Geoprocessing</span><span class="tag">Spatial Analysis</span><span class="tag">Data Management</span></div>
+          </article>
+          <article class="skill-card pillar-card">
+            <span class="skill-label">02 · Automation & code</span>
+            <h3>Programming</h3>
+            <p>Writing readable scripts to automate repetitive GIS tasks, validate spatial data and produce consistent outputs.</p>
+            <ul class="skill-list">
+              <li>Python scripting and ArcPy</li>
+              <li>GeoPandas and Shapely</li>
+              <li>File handling, loops and conditional logic</li>
+              <li>CSV reporting and error handling</li>
+              <li>SQL and PostGIS — actively developing</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">GeoPandas</span><span class="tag">Shapely</span><span class="tag">SQL</span></div>
+          </article>
+          <article class="skill-card pillar-card">
+            <span class="skill-label">03 · Maps on the web</span>
+            <h3>Web GIS & Mapping</h3>
+            <p>Exploring how spatial data, web technologies and mapping platforms come together to deliver accessible geospatial experiences.</p>
+            <ul class="skill-list">
+              <li>ArcGIS Online and web maps</li>
+              <li>ArcGIS JavaScript API — developing</li>
+              <li>Mapbox and web mapping concepts</li>
+              <li>HTML, CSS and JavaScript foundations</li>
+              <li>Responsive portfolio interface</li>
+            </ul>
+            <div class="tags"><span class="tag">ArcGIS Online</span><span class="tag">JavaScript</span><span class="tag">Mapbox</span><span class="tag">HTML / CSS</span></div>
+          </article>
         </div>
+        <p class="skills-note">I distinguish established hands-on experience from technologies I am currently learning. The project links above provide examples of my practical work.</p>
       </div>
     </section>
 
