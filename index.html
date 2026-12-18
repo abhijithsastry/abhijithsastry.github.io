@@ -128,6 +128,17 @@
     .pillar-card .tags { margin-top: auto; }
     .skills-note { color: var(--subtle); font-size: .83rem; margin: 17px 2px 0; }
 
+
+    .technology-strip { display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 12px; }
+    .technology-item { min-height: 105px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; padding: 15px 10px; border: 1px solid var(--line); border-radius: 15px; background: rgba(16,26,43,.7); text-align: center; }
+    .technology-item img { width: 31px; height: 31px; object-fit: contain; }
+    .technology-item strong { font-size: .83rem; line-height: 1.35; }
+    .technology-item span { color: var(--subtle); font-size: .7rem; }
+    .technology-note { color: var(--subtle); font-size: .82rem; margin: 15px 2px 0; }
+    .project-status.learning { color: var(--blue); }
+    @media (max-width: 850px) { .technology-strip { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+    @media (max-width: 620px) { .technology-strip { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+
     .experience { display: grid; grid-template-columns: 220px 1fr; gap: 30px; padding: 27px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16,26,43,.7); }
     .experience-years { color: var(--mint); font-size: 2rem; font-weight: 800; letter-spacing: -.06em; line-height: 1.1; }
     .experience-years small { display: block; margin-top: 7px; color: var(--muted); font-size: .78rem; font-weight: 550; letter-spacing: 0; }
@@ -183,6 +194,7 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
+        <a href="#technology">Technologies</a>
         <a href="#expertise">Expertise</a>
         <a href="#experience">Experience</a>
         <a class="nav-cta" href="#contact">Let's connect <span aria-hidden="true">↗</span></a>
@@ -263,6 +275,39 @@
             <div class="focus-item"><span class="check">✓</span><span>Continuous development with open-source geospatial tools</span></div>
           </div>
         </div>
+      </div>
+    </section>
+
+
+    <section class="section" id="technology">
+      <div class="container">
+        <div class="section-head">
+          <div><div class="kicker">Technology ecosystem</div><h2>Working across GIS platforms</h2></div>
+          <p class="section-intro">A combination of established GIS tools and technologies I am currently learning through practical projects.</p>
+        </div>
+        <div class="technology-strip" aria-label="GIS and programming technologies">
+          <div class="technology-item">
+            <img src="https://cdn.simpleicons.org/esri/0079C1" alt="Esri logo" loading="lazy">
+            <strong>Esri · ArcGIS</strong><span>Professional GIS experience</span>
+          </div>
+          <div class="technology-item">
+            <img src="https://cdn.simpleicons.org/leaflet/199900" alt="Leaflet logo" loading="lazy">
+            <strong>Leaflet</strong><span>Currently learning</span>
+          </div>
+          <div class="technology-item">
+            <img src="https://cdn.simpleicons.org/openstreetmap/7EBC6F" alt="OpenStreetMap logo" loading="lazy">
+            <strong>OpenStreetMap</strong><span>Open map data</span>
+          </div>
+          <div class="technology-item">
+            <img src="https://cdn.simpleicons.org/javascript/F7DF1E" alt="JavaScript logo" loading="lazy">
+            <strong>JavaScript</strong><span>Currently learning</span>
+          </div>
+          <div class="technology-item">
+            <img src="https://cdn.simpleicons.org/python/3776AB" alt="Python logo" loading="lazy">
+            <strong>Python</strong><span>GIS scripting & automation</span>
+          </div>
+        </div>
+        <p class="technology-note">ArcGIS Pro, ArcGIS Online and ArcPy are part of my GIS work. Leaflet and the ArcGIS Maps SDK for JavaScript are being developed through portfolio projects.</p>
       </div>
     </section>
 
@@ -355,12 +400,13 @@
             <p>Exploring how spatial data, web technologies and mapping platforms come together to deliver accessible geospatial experiences.</p>
             <ul class="skill-list">
               <li>ArcGIS Online and web maps</li>
-              <li>ArcGIS JavaScript API — developing</li>
+              <li>ArcGIS Maps SDK for JavaScript — learning</li>
+              <li>Leaflet — learning through a portfolio project</li>
               <li>Mapbox and web mapping concepts</li>
               <li>HTML, CSS and JavaScript foundations</li>
               <li>Responsive portfolio interface</li>
             </ul>
-            <div class="tags"><span class="tag">ArcGIS Online</span><span class="tag">JavaScript</span><span class="tag">Mapbox</span><span class="tag">HTML / CSS</span></div>
+            <div class="tags"><span class="tag">ArcGIS Online</span><span class="tag">ArcGIS Maps SDK</span><span class="tag">Leaflet</span><span class="tag">JavaScript</span><span class="tag">Mapbox</span></div>
           </article>
         </div>
         <p class="skills-note">I distinguish established hands-on experience from technologies I am currently learning. The project links above provide examples of my practical work.</p>
@@ -399,7 +445,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <span>© 2026 Abhijith Sastry · GIS, Python & Spatial Analytics</span>
+      <span>© 2026 Abhijith Sastry · GIS, Python & Web GIS</span>
       <div class="footer-links"><a href="https://github.com/abhijithsastry" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/abhijith-sastry-8437109/" target="_blank" rel="noopener">LinkedIn</a></div>
     </div>
   </footer>
